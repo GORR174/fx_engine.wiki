@@ -2,6 +2,6 @@
 #### Welcome to the FX_Engine wiki!
 * Contents
   * **Introduction**
-    * [[Support]]
+    * [[Community & Support]]
   * **Get Started**
     * [[Installing]]
