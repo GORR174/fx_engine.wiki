@@ -5,3 +5,4 @@
     * [[Community & Support]]
   * **Get Started**
     * [[Installing]]
+    * [[First Application]]
