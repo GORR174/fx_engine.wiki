@@ -9,3 +9,5 @@ Next you need to install this library to your IDE: </br>
 2: Libraries -> New -> Java -> Path to library
 
 ![](https://github.com/GORR174/images/blob/master/FX_Engine/1-2.png)
+
+3: Enjoy! =)
