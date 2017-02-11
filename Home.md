@@ -3,6 +3,7 @@
 * Contents
   * **Introduction**
     * [[Community & Support]]
+    * [[Version history]]
   * **Get Started**
     * [[Installing]]
     * [[First Application]]
