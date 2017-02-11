@@ -6,3 +6,6 @@
   * **Get Started**
     * [[Installing]]
     * [[First Application]]
+  * **Classes**
+    * [[GApplication]]
+    * [[GController]]
