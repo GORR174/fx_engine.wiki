@@ -1,4 +1,11 @@
 # Version history
+## 1.3.2 
+* **[[GApplication]]** and **[[GController]]** are interfaces now (before they were abstract classes)
+* New "isRunning" field in **[[Stopwatch]]** class
+* **[[Timer]]** and **[[Stopwatch]]** classes were moved to "time" package from "utility package"
+* new [test examples](https://github.com/GORR174/fx_engine/tree/master/engine_tester/src/ru/catstack/tester)
+_<p align="right">(30.04.2017)</p>_
+
 ## 1.3.1 
 * Bug fix
 * New method **updateSettings(EngineConfig config)**
