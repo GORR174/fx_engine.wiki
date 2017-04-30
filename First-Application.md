@@ -1,8 +1,8 @@
-To create your first application, you need to create your new java project, add fx_engine to project ([[Installing]]). Nextly you need create Main class (This class must extends [[GApplication]] class) and set URL to your FXML file with method GApp.app.setScene(URL url);
+To create your first application, you need to create your new java project, add fx_engine to project ([[Installing]]). Nextly you need create Main class (This class must implements [[GApplication]] interface) and set URL to your FXML file with method GApp.app.setScene(URL url);
 
 Example:
 
-    public class Main extends GApplication {
+    public class Main implements GApplication {
 
         public static void main(String[] args) {
             Main main = new Main();
@@ -21,11 +21,11 @@ Example:
         }
     }
 
-Next you need to create new controller class, it must extends [[GController]] class and link it with your FXML file
+Next you need to create new controller class, it must implements [[GController]] interface and link it with your FXML file
 
 Example:
 
-    public class SampleController extends GController {
+    public class SampleController implements GController {
 
         @Override
         public void onShow() {
