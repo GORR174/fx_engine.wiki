@@ -1,5 +1,5 @@
 # GController
-This class need to link your FXML file with java.
+This interface need to link your FXML file with java.
 ### Method Summary
 * **onShow** - this method starts, when linked scene is opened.
 
@@ -24,7 +24,7 @@ This class need to link your FXML file with java.
        </children>
     </Pane>
 ### Controller class:
-    public class SampleController extends GController {
+    public class SampleController implements GController {
 
         @Override
         public void onShow() {
